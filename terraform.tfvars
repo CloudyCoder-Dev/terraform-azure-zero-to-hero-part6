@@ -1,0 +1,7 @@
+resource_group_name          = "rg-linux-vm-demo"
+location                     = "canadacentral"
+vm_name                      = "vm-demo-existing"
+os_disk_name                 = "vm-demo-existing_OsDisk_1_324a3eff4308402da1d31d54e9c81534"
+backup_vault_name            = "rsv-demo-existing"
+backup_policy_name           = "disk-backup-policy"
+snapshot_resource_group_name = "rg-linux-vm-demo"
